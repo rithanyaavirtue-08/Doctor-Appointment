@@ -24,7 +24,7 @@ public class Main{
         patient2.setSymptoms(symptoms2);
         patient2.setDoctorType(docType2);
 
-        if(patient1.getDoctorType().equals("General")){
+        if(patient1.getDoctorType()== ("General")){
            DoctorInterface general=new GeneralDoctor("GN573",500);
             System.out.println("PATIENT 1");
             patient1.setGeneralDoctor(general);
@@ -44,7 +44,7 @@ public class Main{
             System.out.println("Appointment ID:"+special.getAppointmentId());
         }
 
-        if(patient2.getDoctorType().equals("General")){
+        if(patient2.getDoctorType() == ("General")){
             DoctorInterface general=new GeneralDoctor("GN44",500);
             System.out.println("PATIENT 2");
             general.setPatient(patient2);
